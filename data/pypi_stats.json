@@ -1,10 +1,10 @@
 {
   "package": "rai-governance-platform",
-  "fetched_at": "2026-12-19T12:24:05.974207Z",
-  "last_day": 2,
+  "fetched_at": "2026-12-20T12:30:41.591630Z",
+  "last_day": 1,
   "last_week": 47,
-  "last_month": 127,
-  "total_all_time": 2268,
+  "last_month": 124,
+  "total_all_time": 2269,
   "series": [
     {
       "date": "2026-06-25",
@@ -617,6 +617,10 @@
     {
       "date": "2026-12-18",
       "downloads": 2
+    },
+    {
+      "date": "2026-12-19",
+      "downloads": 1
     }
   ]
 }
